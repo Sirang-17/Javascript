@@ -1,0 +1,79 @@
+<html>
+<head>
+<title>
+    Arrays
+</title>
+<script>
+// let fruits = ["Apple", "Banana", "Mango"];
+
+// console.log(fruits[0]); // Apple
+// // console.log(fruits[1]); // Banana
+// // console.log(fruits[2]); // Mango
+
+// Create an array
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log("Original Array:", fruits);
+
+// 1. Add at the END
+fruits.push("Orange");
+console.log("After push():", fruits);
+
+// 2. Remove from the END
+fruits.pop();
+console.log("After pop():", fruits);
+
+// 3. Add at the START
+fruits.unshift("Pineapple");
+console.log("After unshift():", fruits);
+
+// 4. Remove from the START
+fruits.shift();
+console.log("After shift():", fruits);
+
+// 5. Length of array
+console.log("Array Length:", fruits.length);
+
+// // 6. Loop using for loop
+// console.log("Using for loop:");
+// for (let i = 0; i < fruits.length; i++) {
+//   console.log(fruits[i]);
+// }
+
+// // 7. Loop using forEach
+// console.log("Using forEach:");
+// fruits.forEach(function(item) {
+//   console.log(item);
+// });
+
+// 8. Check if value exists
+console.log("Includes 'Banana'?", fruits.includes("Banana"));
+console.log("Includes 'Mango'?", fruits.includes("Mango"));
+
+// 9. Find index of a value
+console.log("Index of Mango:", fruits.indexOf("Mango"));
+
+// 10. Sort array
+fruits.sort();
+console.log("After sort():", fruits);
+
+// 11. Reverse array
+fruits.reverse();
+console.log("After reverse():", fruits);
+
+// 12. Convert to string
+let fruitsString = fruits.toString();
+console.log("Array to String:", fruitsString);
+
+
+
+
+</script>
+
+
+</head>
+<body>
+
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numbers = [12, 5, 8, 130, 44, 7, 91, 20];
+
+// Filter method to keep only numbers divisible by 2 (even numbers)
+let evenNumbers = numbers.filter(function(number) { //creates an array filled with all array elements that pass a test
+  return number % 2 === 0;
+});
+
+document.write(evenNumbers, "<br>"); // Output: [12, 8, 130, 44, 20]
+
+let num = [12, 5, 8, 130, 44, 7, 91, 20, 221, 37];
+let oddNumbers = num.filter(function(num) {
+  return num % 2 !== 0;
+});
+
+document.write(oddNumbers, "<br>");
+
+// example2
+let ages = [10, 23, 9 ,20,18];
+let adultAge = ages.filter(age => age >= 18);
+document.write("Original Ages: " + ages + "<br>");
+document.write("Adult Ages: " + adultAge+ "<br> <br>");
+
+//OR
+
+let age = [10, 23, 9, 20, 18];
+function isAdult(ages) {
+  return ages >= 18;
+}
+let adultAges = age.filter(isAdult); //filter(): Goes through each item in the ages array
+// Calls the isAdult() function for every value
+// If isAdult() returns:
+// true → the value is kept
+// false → the value is removed
+document.write("Ordginal Ages: "+ age + "<br>");
+document.write("Adult Ages: "+adultAges+ "<br>");
+    </script>
+</body>
+</html>

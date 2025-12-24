@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Object Example</title>
+</head>
+<body>
+
+<script>
+let army = {
+  minAge: 18,
+  maxAge: 27,
+  canJoin(user) {
+    return user.age >= this.minAge && user.age < this.maxAge;
+    //
+  }
+};
+
+let users = [
+  {age: 16},
+  {age: 20},
+  {age: 23},
+  {age: 30}
+];
+
+console.log(army);
+let soldiers = users.filter(army.canJoin, army);
+document.write("<p>Total Soldiers: " + soldiers.length + "</p>");
+
+document.write("<p>Eligible Ages (canJoin): ");
+for (let i = 0; i < soldiers.length; i++) {
+  document.write(soldiers[i].age + " ");
+}
+document.write("</p>");
+</script>
+
+</body>
+</html>

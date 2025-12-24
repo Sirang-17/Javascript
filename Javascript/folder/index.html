@@ -1,0 +1,45 @@
+<html>
+<head>
+<title>
+     First DAY
+
+</title>
+<script>
+
+    let baseSalary = 50000;  
+let bonus = 7000;  
+let taxRate = 0.12;   // 12%
+let loanDeduction = 3000;
+
+// 1. Final Salary (before tax)
+let finalSalary = baseSalary + bonus - loanDeduction;
+
+// 2. Tax Amount
+let taxAmount = finalSalary * taxRate;
+
+// 3. Salary After Tax
+let salaryAfterTax = finalSalary - taxAmount;
+
+// 4. Summary String
+let summary = "Your final salary after tax is: " + salaryAfterTax;
+
+// Output
+console.log("Final Salary (before tax):", finalSalary);
+console.log("Tax Amount:", taxAmount);
+console.log("Salary After Tax:", salaryAfterTax);
+console.log(summary);
+
+</script>
+
+
+
+</head>
+<body>
+<h1> ALI AHMED</h1>
+
+
+
+</body>
+
+
+</html>
